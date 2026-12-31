@@ -1,4 +1,4 @@
-# The Archive Notes — saranghems-sys.github.io
+# The Archive Notes — thearchivenotes.github.io
 
 Static English essay site. Plain HTML + CSS, no build step, no trackers, no external fonts or scripts.
 Published with GitHub Pages from the `main` branch (root).

@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>The Archive Notes</title>
-    <link>https://saranghems-sys.github.io/</link>
-    <atom:link href="https://saranghems-sys.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://thearchivenotes.github.io/</link>
+    <atom:link href="https://thearchivenotes.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>An English-language editorial archive of essays on deduction games, medical history and sound.</description>
     <language>en</language>
     <copyright>© 2026 The Archive Notes</copyright>
@@ -11,8 +11,8 @@
     <generator>hand-written XML</generator>
     <item>
       <title>12 Players Entered My 1979 3D Room. Only 1 Opened the Sealed File.</title>
-      <link>https://saranghems-sys.github.io/posts/12-players-entered-my-1979-3d-room.html</link>
-      <guid isPermaLink="true">https://saranghems-sys.github.io/posts/12-players-entered-my-1979-3d-room.html</guid>
+      <link>https://thearchivenotes.github.io/posts/12-players-entered-my-1979-3d-room.html</link>
+      <guid isPermaLink="true">https://thearchivenotes.github.io/posts/12-players-entered-my-1979-3d-room.html</guid>
       <pubDate>Thu, 31 Dec 2026 01:40:00 +0900</pubDate>
       <dc:creator>The Archive Notes</dc:creator>
       <category>Deduction games</category>

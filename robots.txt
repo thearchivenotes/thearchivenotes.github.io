@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saranghems-sys.github.io/sitemap.xml
+Sitemap: https://thearchivenotes.github.io/sitemap.xml
